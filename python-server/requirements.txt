@@ -1,0 +1,2 @@
+# Only needed for --mode serial; mock mode requires nothing extra.
+pyserial>=3.5
